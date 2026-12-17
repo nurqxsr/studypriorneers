@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study Priorneers · Maths tutoring with Cikgu Qaisara</title>
+<meta name="claude:search" content="Personal website for an online Mathematics and Additional Mathematics tutor teaching Form 1 to 5 students in Malaysia. Visitors see her profile and rates, read pop-up student feedback, learn why to choose her, and contact her by WhatsApp or Telegram. Soft painted florals, ribbon and gingham patterns, cute cat stickers and a burgundy footer, like a pastel tutor portfolio or landing page.">
+<meta name="description" content="Online Mathematics & Add Maths tutoring for Form 1–5 with Cikgu Qaisara. Group RM20, 1-to-1 RM25 per 1 hr 30 min session. Free recorded trial lesson.">
+<link rel="icon" href="images/logo.png">
+<style>
+@font-face{font-family:"Jakarta";src:url(fonts/PlusJakartaSans.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:"DM Serif";src:url(fonts/DMSerifDisplay-Regular.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"DM Serif";src:url(fonts/DMSerifDisplay-Italic.woff2) format("woff2");font-style:italic;font-display:swap}
+@font-face{font-family:"Archivo Black";src:url(fonts/ArchivoBlack-Regular.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Script";src:url(fonts/DancingScript.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{
+  --cream:#FCEFB9;--butter:#F8D27E;--sage:#B4D7CD;--slate:#93A8C2;--pink:#E36679;--blush:#F6CBD2;
+  --rose:#B8405A;--orange:#E47A38;--lime:#CDF293;--wine:#7A1630;--beige:#F5E6CC;
+  --ink:#22302A;--muted:#56645D;--paper:#FFFDF6;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 "Jakarta",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;font-weight:400;line-height:1.05}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 28px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;border:0;cursor:pointer;font:600 15px "Jakarta",sans-serif;transition:transform .2s,background .2s,color .2s}
+.btn:hover{background:var(--rose);transform:translateY(-2px)}
+a:focus-visible,.btn:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.tag{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:14px;color:var(--rose)}
+.tag::after{content:"";width:56px;height:1px;background:currentColor}
+.pop{opacity:0;transform:scale(.6) rotate(var(--r,0deg));transition:opacity .5s,transform .6s cubic-bezier(.34,1.56,.64,1)}
+.pop.in{opacity:1;transform:scale(1) rotate(var(--r,0deg))}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.pop{opacity:1;transform:rotate(var(--r,0deg))}}
+</style>
+</head>
+<body>
+
+<!-- ================= 1. HERO ================= -->
+<style>
+.page{background:url(images/long-bg.jpg) top center/100% auto repeat-y;position:relative}
+.page::before{content:"";position:absolute;inset:0;background:rgba(255,253,246,.42);pointer-events:none}
+.page>*{position:relative}
+.hero{position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,253,246,.9) 0%,rgba(255,253,246,.7) 42%,rgba(255,253,246,0) 72%);-webkit-mask-image:linear-gradient(#000 65%,transparent);mask-image:linear-gradient(#000 65%,transparent)}
+.hero>*{position:relative}
+.topbar{position:sticky;top:0;z-index:50;background:var(--wine);color:var(--beige);box-shadow:0 6px 20px rgba(74,10,28,.25)}
+.topbar>.wrap{position:relative;z-index:1}
+.spk{position:absolute;left:var(--x);top:var(--y);width:var(--s);height:var(--s);pointer-events:none;color:var(--c,#FCE8D5);filter:drop-shadow(0 0 4px currentColor);animation:twinkle var(--d,2.6s) ease-in-out infinite;animation-delay:var(--w,0s)}
+.spk svg{width:100%;height:100%;fill:currentColor;display:block}
+.spk.dot{border-radius:50%;background:currentColor}
+@keyframes twinkle{0%,100%{opacity:.2;transform:scale(.45) rotate(0deg)}50%{opacity:1;transform:scale(1) rotate(25deg)}}
+@media(max-width:760px){.spk.wide{display:none}}
+.topbar::after{content:"";display:block;height:8px;background:repeating-conic-gradient(var(--blush) 0 25%,var(--paper) 0 50%) 0 0/8px 8px}
+nav{display:flex;align-items:center;flex-wrap:wrap;gap:10px 24px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo img{width:58px;height:58px;border-radius:50%}
+.logo span{font:400 22px/1.1 "DM Serif",serif;color:var(--beige)}
+.logo .sub{display:block;font:600 12px/1.4 "Jakarta",sans-serif;color:var(--blush);margin-top:3px}
+.links{display:flex;align-items:center;gap:34px;margin:0 0 0 auto;padding:0;list-style:none}
+.links a,.links .soon{font-weight:600;font-size:15px;padding:6px 0;border-bottom:2px solid transparent}
+.links a{text-decoration:none}
+.links a:hover{border-color:var(--blush);color:var(--blush)}
+.soon{opacity:.55;cursor:default}
+.soon small{font-size:10px;font-weight:700;background:var(--blush);color:var(--wine);border-radius:999px;padding:2px 7px;margin-left:6px;vertical-align:2px}
+@media(max-width:760px){
+  nav{justify-content:center;padding:10px 0}
+  .links{width:100%;margin:0;justify-content:center;gap:6px 14px;flex-wrap:wrap}
+  .soon small{margin-left:4px}
+  .links a,.links .soon{font-size:13px;padding:4px 0}
+}
+
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:36px;align-items:stretch;padding:54px 0 0}
+.hero-text{align-self:center;padding-bottom:26px}
+.kicker{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.class-pill{display:inline-flex;align-items:center;gap:8px;background:var(--wine);color:var(--beige);font-weight:700;font-size:15px;padding:8px 16px;border-radius:999px;box-shadow:0 6px 16px rgba(122,22,48,.25)}
+.class-pill::before{content:"";width:8px;height:8px;border-radius:50%;background:#FFE74C;box-shadow:0 0 8px #FFE74C}
+.hero h1{font:400 clamp(44px,5.6vw,78px)/1.02 "DM Serif",serif;margin:18px 0 22px}
+.hero h1 em{color:var(--rose)}
+.lead{font-size:18px;color:var(--muted);max-width:31em;margin:0 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.trial{background:transparent;color:var(--ink);border:1.5px solid var(--ink);backdrop-filter:blur(4px)}
+.trial:hover{color:#fff}
+.prices{display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:14px;margin-top:34px}
+.pbox{background:#F6EBCE;color:#2A1410;border-radius:18px;padding:14px 22px 16px;text-align:center;box-shadow:0 8px 20px rgba(122,22,48,.1)}
+.pbox small{display:block;font:400 20px/1.2 "DM Serif",serif}
+.pbox b{display:block;font:800 clamp(28px,2.6vw,38px)/1.05 "Jakarta",sans-serif;letter-spacing:-.02em;margin-top:2px;white-space:nowrap}
+.pbox.info{background:none;box-shadow:none;padding:4px 0;text-align:center;align-items:center;display:flex;flex-direction:column;justify-content:center;gap:4px;color:var(--ink)}
+.pbox.info span{font-size:16px;font-weight:700;line-height:1.4}
+.pbox.info strong{font-size:19px;font-weight:800;color:var(--rose)}
+.per{grid-column:1/-1;margin:-4px 0 0;font-size:13px;color:var(--muted)}
+.me{position:relative;min-height:0;clip-path:inset(-60px -60px 0 -60px)}
+.me::before{content:"";position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:min(92%,350px);height:calc(100% - 110px);border-radius:999px 999px 0 0;background:linear-gradient(180deg,var(--butter),var(--blush) 70%,var(--pink));box-shadow:0 18px 50px rgba(122,22,48,.35),inset 0 -40px 40px -20px rgba(122,22,48,.25)}
+.me::after{content:"";position:absolute;left:50%;bottom:-18px;transform:translateX(-50%);width:min(100%,420px);height:46px;border-radius:50%;background:radial-gradient(rgba(74,10,28,.45),transparent 70%);filter:blur(6px)}
+.me img{position:absolute;z-index:1;left:50%;top:20px;transform:translateX(-50%);width:96%;max-width:400px;filter:drop-shadow(0 24px 28px rgba(74,10,28,.38)) drop-shadow(0 4px 6px rgba(74,10,28,.2))}
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 24px}
+.chip{flex:1 1 150px;background:var(--paper);border-left:4px solid var(--rose);border-radius:14px;padding:10px 14px;box-shadow:0 8px 22px rgba(34,48,42,.12);font-size:13px;color:var(--muted);line-height:1.3}
+.chip:nth-child(2){border-color:var(--orange)}.chip:nth-child(3){border-color:#5E9C8A}
+.chip b{display:block;font-size:18px;color:var(--ink)}
+@media(max-width:1100px){
+  .hero-grid{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:24px}
+  .me{min-height:0}
+  .prices{grid-template-columns:1fr 1fr}
+  .pbox.info{grid-column:1/-1}
+}
+@media(max-width:700px){
+  .hero::before{background:rgba(255,253,246,.72);-webkit-mask-image:linear-gradient(#000 88%,transparent);mask-image:linear-gradient(#000 88%,transparent)}
+  .hero-grid{display:flex;flex-direction:column;align-items:stretch;padding:30px 0 40px;gap:18px}
+  .hero-text{display:contents}
+  .hero-text .kicker{order:1}.hero h1{order:2;margin:0}.chips{order:3;margin:0}.me{order:4}.lead{order:5;margin:0}.cta{order:6}.prices{order:7;margin-top:6px}
+  .me{min-height:0;height:440px;clip-path:inset(-60px -60px 0 -60px)}
+  .hero-text{padding-bottom:0}
+  .pbox.info{text-align:center;padding:0}
+  .chips{gap:8px}.chip{font-size:11px;padding:8px 8px 8px 10px;flex:1 1 90px;border-left-width:3px}.chip b{font-size:14px;white-space:nowrap}
+}
+@media(max-width:520px){.logo img{width:48px;height:48px}.logo span{font-size:18px}}
+</style>
+
+<div class="topbar">
+    <span class="spk " style="--x:1.5%;--y:22%;--s:14px;--c:#FCE8D5;--d:2.4s;--w:0s" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12 16 13 13 16 12 24 11 16 8 13 0 12 8 11 11 8 12 0Z"/></svg></span><span class="spk " style="--x:4%;--y:62%;--s:8px;--c:#F8D27E;--d:3s;--w:-1s" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12 16 13 13 16 12 24 11 16 8 13 0 12 8 11 11 8 12 0Z"/></svg></span><span class="spk wide" style="--x:24%;--y:18%;--s:12px;--c:#F6CBD2;--d:2.8s;--w:-.6s" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12 16 13 13 16 12 24 11 16 8 13 0 12 8 11 11 8 12 0Z"/></svg></span><span class="spk wide" style="--x:31%;--y:60%;--s:18px;--c:#FCE8D5;--d:3.2s;--w:-1.8s" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12 16 13 13 16 12 24 11 16 8 13 0 12 8 11 11 8 12 0Z"/></svg></span><span class="spk wide" style="--x:39%;--y:26%;--s:9px;--c:#F8D27E;--d:2.5s;--w:-1.2s" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12 16 13 13 16 12 24 11 16 8 13 0 12 8 11 11 8 12 0Z"/></svg></span><span class="spk wide" style="--x:46%;--y:58%;--s:13px;--c:#FCE8D5;--d:2.9s;--w:-.3s" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12 16 13 13 16 12 24 11 16 8 13 0 12 8 11 11 8 12 0Z"/></svg></span><span class="spk wide" style="--x:53%;--y:20%;--s:16px;--c:#F6CBD2;--d:3.4s;--w:-2.2s" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12 16 13 13 16 12 24 11 16 8 13 0 12 8 11 11 8 12 0Z"/></svg></span><span class="spk " style="--x:97%;--y:30%;--s:15px;--c:#FCE8D5;--d:2.7s;--w:-1.5s" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12 16 13 13 16 12 24 11 16 8 13 0 12 8 11 11 8 12 0Z"/></svg></span><span class="spk " style="--x:94%;--y:70%;--s:9px;--c:#F8D27E;--d:3.1s;--w:-.8s" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12 16 13 13 16 12 24 11 16 8 13 0 12 8 11 11 8 12 0Z"/></svg></span><span class="spk dot wide" style="--x:15%;--y:70%;--s:4px;--c:#FCE8D5;--d:2.2s;--w:-.5s" aria-hidden="true"></span><span class="spk dot wide" style="--x:35%;--y:40%;--s:3px;--c:#F8D27E;--d:2.6s;--w:-1.4s" aria-hidden="true"></span><span class="spk dot wide" style="--x:58%;--y:68%;--s:4px;--c:#FCE8D5;--d:2.4s;--w:-2s" aria-hidden="true"></span><span class="spk dot " style="--x:99%;--y:85%;--s:3px;--c:#F6CBD2;--d:2s;--w:-.9s" aria-hidden="true"></span>
+  <div class="wrap">
+    <nav>
+      <a class="logo" href="#home"><img src="images/logo.png" alt="Study Priorneers logo"><span>Study Priorneers<small class="sub">Maths Tutoring Class</small></span></a>
+      <ul class="links">
+        <li><a href="#home">Home</a></li>
+        <li><span class="soon" aria-disabled="true">My Background<small>soon</small></span></li>
+        <li><a href="#feedback">Feedback</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+
+<main class="page">
+<header class="hero" id="home">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <div class="kicker"><span class="class-pill">Online Tutoring Class</span><span class="tag">2027 enrolment is open</span></div>
+        <h1>Stronger basics,<br><em>brighter</em> results.</h1>
+        <div class="chips">
+          <div class="chip"><b>SPM 9A+ 2A</b>A+ in all STEM subjects</div>
+          <div class="chip"><b>JPA scholar</b>Computer Engineering, UTP</div>
+          <div class="chip"><b>4.00 CGPA</b>Foundation in Engineering</div>
+        </div>
+        <p class="lead">Assalamualaikum and hi ◡̈ I’m Qaisara, currently a Computer Engineering undergraduate at UTP who loves teaching and helping others.</p>
+        <div class="cta">
+          <a class="btn" href="#contact">Book your slot →</a>
+          <a class="btn trial" href="https://wa.me/60108474091?text=Hi%20Cikgu%20Qaisara!%20I%27d%20like%20to%20try%20the%20free%20recorded%20trial%20lesson." target="_blank" rel="noopener">Free trial lesson</a>
+        </div>
+        <div class="prices">
+          <div class="pbox"><small>Group</small><b>RM 20</b></div>
+          <div class="pbox"><small>1-to-1</small><b>RM 25</b></div>
+          <div class="pbox info"><strong>Mathematics &amp; Add Maths</strong><span>Open for Form 1–5</span><span>1 hr 30 min per session, online</span></div>
+          <p class="per">Prices are per student, per session.</p>
+        </div>
+      </div>
+      <div class="me">
+        <img src="images/profile.png" alt="Nur Qaisara holding two crystal awards">
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ================= 2. FEEDBACK ================= -->
+<style>
+.fb{position:relative;padding:0 0 70px}
+.fb>.wrap{position:relative}
+.panel{max-width:1180px;margin:0 auto;aspect-ratio:16/9;background:linear-gradient(rgba(255,255,255,.35),rgba(255,255,255,.35)),#fff url(images/feedback-bg.jpg) center/cover;border-radius:26px;box-shadow:0 30px 60px rgba(74,10,28,.22),0 0 0 6px rgba(255,255,255,.6);padding:30px 40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto auto auto;align-content:center;align-items:center;gap:14px 26px}
+.fb-title{grid-column:1/-1;grid-row:2;align-self:center;padding:6px 0;display:flex;align-items:center;justify-content:center;gap:clamp(20px,5vw,70px);text-align:center;position:relative;z-index:1}
+.pill{display:inline-block;flex:none;background:var(--blush);color:var(--wine);font:700 17px "Jakarta",sans-serif;padding:7px 18px;border-radius:12px;transform:rotate(-2deg);box-shadow:0 4px 0 #E8A1AF}
+.fb-title h2{margin:0}
+.fb-title .l1{display:inline-block;font:400 clamp(26px,3.1vw,42px)/1 "Archivo Black",sans-serif;letter-spacing:-.03em;white-space:nowrap;background:linear-gradient(transparent 55%,var(--blush) 55%,var(--blush) 88%,transparent 88%);padding:0 8px}
+.fb-title .l2{display:block;font:italic 400 clamp(42px,5.4vw,72px)/1 "DM Serif",serif;color:var(--rose);margin-top:4px}
+.yellow{display:inline-block;margin:0;background:#FFE74C;font:700 16px "Jakarta",sans-serif;padding:7px 16px;border-radius:12px;--r:4deg;box-shadow:0 4px 0 #E2C42C}
+.notes{display:contents}
+.note{position:relative;z-index:2;align-self:center;opacity:0;transform:translateY(40px) scale(.4) rotate(0deg);transition:opacity .45s,transform .7s cubic-bezier(.34,1.7,.5,1),box-shadow .3s;border-radius:18px;padding:12px 16px;box-shadow:0 10px 26px rgba(122,22,48,.14);font-size:14px;line-height:1.42;display:flex;gap:10px;align-items:flex-start;transition-property:opacity,transform,box-shadow}
+.note.in{opacity:1;transform:translateY(0) scale(1) rotate(var(--r))}
+.note.in:hover{transform:translateY(-4px) scale(1.03) rotate(0deg);box-shadow:0 16px 34px rgba(122,22,48,.2)}
+.note img{width:42px;height:42px;flex:none;object-fit:contain}
+.note b{font-size:14px;color:var(--wine);margin-right:6px}
+.note .st{color:var(--orange);font-size:11px;letter-spacing:1px}
+.note p{margin:3px 0 0}
+.n0{grid-column:1;grid-row:1;--r:-2deg;background:#E3F1EC}
+.n1{grid-column:2;grid-row:1;--r:1.5deg;background:#FFF5D6;margin-top:22px}
+.n2{grid-column:3;grid-row:1;--r:-1.5deg;background:#FDE4E8}
+.n3{grid-column:1;grid-row:3;--r:2deg;background:#E5ECF5}
+.n4{grid-column:2;grid-row:3;--r:-2deg;background:#FFF5D6;margin-bottom:22px}
+.n5{grid-column:3;grid-row:3;--r:1.5deg;background:#E3F1EC}
+@media(max-width:1000px){
+  .fb{padding:0 0 50px}
+  .panel{aspect-ratio:auto;padding:30px 22px;gap:14px 16px;border-radius:22px}
+  .note{font-size:13px;padding:12px}.note img{width:34px;height:34px}
+}
+@media(max-width:760px){
+  .panel{display:flex;flex-direction:column;padding:28px 16px}
+  .n0,.n1,.n2{order:1}.fb-title{order:2;padding:14px 0;flex-direction:column;gap:12px}.n3,.n4,.n5{order:3}
+  .note{margin:0!important}
+  .note:nth-of-type(odd){margin-right:16px!important}.note:nth-of-type(even){margin-left:16px!important}
+}
+</style>
+
+<section class="fb" id="feedback">
+  <div class="wrap">
+    <div class="panel">
+      <div class="fb-title">
+        <span class="pill">Real Feedback</span>
+        <h2><span class="l1">from previous</span><span class="l2">students</span></h2>
+        <span class="yellow pop">Interesting class ✨</span>
+      </div>
+      <div class="notes" id="notes"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 3. WHY CHOOSE ME ================= -->
+<style>
+.why{padding:0 24px 70px}
+.why-in{max-width:1180px;margin:0 auto;background:var(--paper);padding:0 24px 80px;position:relative;border-radius:26px;overflow:hidden;box-shadow:0 30px 60px rgba(74,10,28,.18),0 0 0 6px rgba(255,255,255,.6)}
+.why-in::before{content:"";display:block;height:14px;margin:0 -24px 70px;background:repeating-linear-gradient(90deg,var(--wine) 0 14px,transparent 14px 24px)}
+.why-head{text-align:center;max-width:760px;margin:0 auto}
+.why-head h3{font:700 22px "Jakarta",sans-serif;margin-bottom:12px}
+.why-head h2{font:italic 400 clamp(38px,5.4vw,64px)/1.05 "DM Serif",serif;color:var(--rose)}
+.why-head p{color:var(--muted);margin:14px 0 0}
+.creds{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:30px auto 56px;max-width:980px;padding:0;list-style:none}
+.creds li{background:var(--cream);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600}
+.creds li:nth-child(2n){background:#E3F1EC}.creds li:nth-child(3n){background:#FDE4E8}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;max-width:1100px;margin:0 auto}
+.card{text-align:center}
+.card .pic{aspect-ratio:1/1;border-radius:22px;display:grid;place-items:center;position:relative;margin-bottom:16px;transition:transform .3s}
+.card:hover .pic{transform:translateY(-6px) rotate(-1.5deg)}
+.card .pic img{width:auto;height:auto;max-width:52%;max-height:58%;filter:drop-shadow(0 10px 12px rgba(0,0,0,.18))}
+.card .badge{position:absolute;top:-10px;right:-8px;background:var(--wine);color:var(--beige);font:700 12px "Jakarta",sans-serif;padding:6px 10px;border-radius:999px;transform:rotate(8deg)}
+.card h4{margin:0;font:400 26px/1.1 "DM Serif",serif}
+.card p{margin:8px auto 0;font-size:14px;color:var(--muted);max-width:22em}
+.notice{max-width:860px;margin:64px auto 0;background:var(--cream);border:2px solid var(--wine);border-radius:22px;padding:26px 30px;display:flex;gap:20px;align-items:flex-start;box-shadow:8px 8px 0 var(--wine)}
+.notice .ic{flex:none;width:52px;height:52px;border-radius:50%;background:var(--wine);color:var(--beige);display:grid;place-items:center;font:400 28px "Archivo Black",sans-serif}
+.notice h4{margin:0 0 6px;font:400 18px "Archivo Black",sans-serif;color:var(--wine);letter-spacing:.01em}
+.notice p{margin:0}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.cards{gap:14px}.card h4{font-size:21px}.notice{flex-direction:column;padding:22px;box-shadow:5px 5px 0 var(--wine)}}
+</style>
+
+<section class="why" id="background">
+  <div class="why-in">
+    <div class="why-head">
+      <h3>Why choose me?</h3>
+      <h2>I’ll help you love Maths, one step at a time.</h2>
+      <p>I’ve been where you are. Here’s my background, and what you get in every class.</p>
+    </div>
+    <ul class="creds">
+      <li>SPM 9A+ 2A, A+ in all STEM subjects</li>
+      <li>JPA scholar</li>
+      <li>Computer Engineering undergraduate, UTP</li>
+      <li>Foundation in Engineering: 4.00</li>
+      <li>⭐ Excellence Leadership Award recipient</li>
+    </ul>
+    <div class="cards" id="cards"></div>
+    <div class="notice">
+      <div class="ic">!</div>
+      <div>
+        <h4>CLASS SCHEDULING NOTICE</h4>
+        <p>Classes are subject to the availability of both the tutor and students. It is advisable to book classes at least two days in advance to secure your preferred time slot. However, scheduling may be more flexible during the tutor’s semester breaks due to increased availability.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 4. CONTACT ================= -->
+<style>
+.contact{position:relative;padding:0 24px 90px}
+.contact>.wrap{position:relative;max-width:1180px;background:rgba(255,253,246,.9);border-radius:26px;padding:56px clamp(20px,4vw,56px);box-shadow:0 30px 60px rgba(74,10,28,.18),0 0 0 6px rgba(255,255,255,.6);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 44px;align-items:center}
+.ct-pill{display:inline-block;background:#E5ECF5;color:#3F5676;font-weight:700;font-size:13px;padding:6px 14px;border-radius:8px}
+.ct-head{display:flex;align-items:center;gap:16px;margin:18px 0}
+.ct-head h2{font:400 clamp(40px,4.6vw,64px)/1 "DM Serif",serif;white-space:nowrap}
+.ct-head img{width:96px;animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px) rotate(4deg)}}
+.ct-sub{font-weight:700;font-size:19px;margin:0 0 18px;max-width:28em}
+.about-slot{border:2px dashed #CDBFA0;border-radius:16px;padding:16px 18px;color:var(--muted);font-size:15px;margin-bottom:26px;background:rgba(255,255,255,.5)}
+.ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:8px 0 0;padding:0;list-style:none}
+.ways li>a,.ways li>div{display:flex;align-items:center;gap:8px;height:100%;text-decoration:none;background:#FAF1DC;border-radius:14px;padding:10px;box-shadow:0 6px 18px rgba(34,48,42,.08);transition:transform .2s}
+.ways li>a:hover{transform:translateY(-3px)}
+.ways .ico{flex:none;width:32px;height:32px;border-radius:10px;display:grid;place-items:center;color:#fff}
+.ways .ico svg{width:18px;height:18px;fill:currentColor}
+.ways b{display:block;font-size:12px;color:var(--muted);font-weight:600}
+.ways span{font-weight:700;font-size:13px;white-space:nowrap}
+.li{display:flex;align-items:center;gap:12px;margin-top:10px;text-decoration:none;background:#FAF1DC;box-shadow:0 6px 18px rgba(34,48,42,.08);border-radius:14px;padding:10px 14px;font-weight:700;font-size:15px;color:#0A4A86;transition:transform .2s}
+.li:hover{transform:translateY(-3px)}
+.li .ico{flex:none;width:32px;height:32px;border-radius:8px;background:#0A66C2;color:#fff;display:grid;place-items:center}
+.li .ico svg{width:18px;height:18px;fill:currentColor}
+.li b{display:block;font-size:12px;font-weight:600;color:var(--muted)}
+.join{grid-column:1/-1;display:block;text-align:center;text-decoration:none;background:var(--wine);color:var(--beige);border-radius:22px;padding:20px 24px;transition:transform .2s,box-shadow .2s;box-shadow:0 6px 0 #4E0D1E}
+.join:hover{transform:translateY(-3px);box-shadow:0 9px 0 #4E0D1E}
+.join b{display:block;font:400 20px "Archivo Black",sans-serif}
+.join span{font-size:15px;opacity:.9}
+.photo{position:relative}
+.photo{margin:0}
+.photo img{border-radius:28px;width:100%;box-shadow:0 24px 50px rgba(34,48,42,.22)}
+.photo figcaption{margin-top:18px;text-align:center;font-weight:700;font-size:17px;line-height:1.45}
+.photo figcaption span{display:block;font-weight:500;font-size:14px;color:var(--muted)}
+.photo .tape{position:absolute;top:-14px;left:50%;width:120px;height:32px;transform:translateX(-50%) rotate(-3deg);background:rgba(246,203,210,.85);border-radius:4px}
+@media(max-width:900px){.contact{padding:0 14px 60px}.why{padding:0 14px 50px}.contact>.wrap{grid-template-columns:1fr;gap:28px}.ct-head img{width:76px}}
+@media(max-width:480px){.ways{grid-template-columns:1fr}}
+@media(min-width:901px) and (max-width:1150px){.ways{grid-template-columns:1fr}}
+</style>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <span class="ct-pill">Your favourite study community</span>
+      <div class="ct-head"><h2>Contact now!</h2><img src="images/stickers/cat23.png" alt="" aria-hidden="true"></div>
+      <p class="ct-sub">Ready to build stronger basics? Message me to book your slot or try a free recorded trial lesson. 💗</p>
+      <ul class="ways">
+        <li><a href="https://wa.me/60108474091?text=Hi%20Cikgu%20Qaisara!%20I%27d%20like%20to%20book%20a%20slot." target="_blank" rel="noopener"><span class="ico" style="background:#25D366"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.2 5.1 5.1 0 0 0 1 2.6 11.6 11.6 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg></span><div><b>WhatsApp</b><span>010-847 4091</span></div></a></li>
+        <li><a href="https://t.me/qxsr_07" target="_blank" rel="noopener"><span class="ico" style="background:#2AABEE"><svg viewBox="0 0 24 24"><path d="M21.9 4.3 18.8 19c-.2 1-.9 1.3-1.7.8l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.8 8.7-7.9c.4-.3-.1-.5-.6-.2L6.8 12.9 2.2 11.4c-1-.3-1-1 .2-1.5L20.5 3c.8-.3 1.6.2 1.4 1.3z"/></svg></span><div><b>Telegram</b><span>@qxsr_07</span></div></a></li>
+        <li><a href="https://www.tiktok.com/@kitschter_" target="_blank" rel="noopener"><span class="ico" style="background:#111"><svg viewBox="0 0 24 24"><path d="M16.6 3a4.8 4.8 0 0 0 3.9 4.3v3.1a8 8 0 0 1-3.9-1.2v6.2A6 6 0 1 1 10.6 9.4v3.2a2.9 2.9 0 1 0 2.9 2.9V3z"/></svg></span><div><b>TikTok</b><span>Study Priorneer</span></div></a></li>
+      </ul>
+      <a class="li" href="https://www.linkedin.com/in/nur-qaisara-binti-mohd-rodzi-795a0135a" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg></span><span><b>Get to know me</b>LinkedIn profile →</span></a>
+    </div>
+    <figure class="photo">
+      <span class="tape"></span>
+      <img src="images/convo.jpg" alt="Qaisara and her sister Qistina holding awards at a school event">
+      <figcaption>Me with my sister, Qistina<span>who has helped me a lot along the way in my effort to help students.</span></figcaption>
+    </figure>
+      <a class="join" href="https://t.me/kitschter" target="_blank" rel="noopener"><b>JOIN my study group: studypriorneers →</b><span>and feel free to ask questions</span></a>
+  </div>
+</section>
+
+<!-- ================= 5. FOOTER ================= -->
+<style>
+footer{position:relative;background:var(--wine);color:var(--beige);overflow:hidden}
+footer>.wrap{position:relative;z-index:1}
+footer::before{content:"";display:block;height:28px;background:repeating-conic-gradient(var(--blush) 0 25%,var(--paper) 0 50%) 0 0/28px 28px}
+.f-brand{display:flex;align-items:center;justify-content:center;gap:clamp(14px,2.5vw,34px);margin-top:10px}
+.f-brand img{width:clamp(64px,10vw,140px);border-radius:50%;box-shadow:0 8px 22px rgba(0,0,0,.25);flex:none}
+.f-brand .big{margin:0}
+.mottos{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:0 0 10px;padding-top:56px}
+.motto{font-weight:700;font-size:15px;padding:8px 16px;border-radius:12px;color:var(--ink);box-shadow:0 4px 0 rgba(0,0,0,.25)}
+.big{font:700 clamp(54px,10vw,150px)/1 "Script",cursive;text-align:center;color:var(--blush);margin:10px 0 0;white-space:nowrap;letter-spacing:-.01em}
+.stk{position:absolute;width:clamp(54px,7vw,92px);filter:drop-shadow(0 6px 8px rgba(0,0,0,.25));pointer-events:none}
+.f-bot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;border-top:1px solid rgba(245,230,204,.25);margin-top:24px;padding:18px 0 26px;font-size:13px;opacity:.85}
+.f-bot small{flex-basis:100%;order:3;font-size:12px;opacity:.75}
+.f-bot a{font-weight:700;font-size:15px;text-decoration:none;color:var(--blush)}
+@media(max-width:900px){.big{white-space:normal}}
+@media(max-width:600px){.f-brand{flex-direction:column}.big{text-align:center}.hide-sm{display:none}}
+</style>
+
+</main>
+
+<footer>
+  <span class="spk " style="--x:10%;--y:12%;--s:16px;--c:#FCE8D5;--d:2.6s;--w:0s" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12 16 13 13 16 12 24 11 16 8 13 0 12 8 11 11 8 12 0Z"/></svg></span><span class="spk wide" style="--x:27%;--y:7%;--s:11px;--c:#F8D27E;--d:3s;--w:-1s" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12 16 13 13 16 12 24 11 16 8 13 0 12 8 11 11 8 12 0Z"/></svg></span><span class="spk wide" style="--x:63%;--y:6%;--s:14px;--c:#F6CBD2;--d:2.8s;--w:-.6s" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12 16 13 13 16 12 24 11 16 8 13 0 12 8 11 11 8 12 0Z"/></svg></span><span class="spk " style="--x:84%;--y:16%;--s:12px;--c:#FCE8D5;--d:3.2s;--w:-1.8s" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12 16 13 13 16 12 24 11 16 8 13 0 12 8 11 11 8 12 0Z"/></svg></span><span class="spk " style="--x:97%;--y:50%;--s:18px;--c:#F8D27E;--d:2.5s;--w:-1.2s" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12 16 13 13 16 12 24 11 16 8 13 0 12 8 11 11 8 12 0Z"/></svg></span><span class="spk " style="--x:2%;--y:78%;--s:14px;--c:#FCE8D5;--d:2.9s;--w:-.3s" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12 16 13 13 16 12 24 11 16 8 13 0 12 8 11 11 8 12 0Z"/></svg></span><span class="spk wide" style="--x:55%;--y:96%;--s:10px;--c:#F6CBD2;--d:3.4s;--w:-2.2s" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12 16 13 13 16 12 24 11 16 8 13 0 12 8 11 11 8 12 0Z"/></svg></span><span class="spk wide" style="--x:80%;--y:94%;--s:15px;--c:#FCE8D5;--d:2.7s;--w:-1.5s" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12 16 13 13 16 12 24 11 16 8 13 0 12 8 11 11 8 12 0Z"/></svg></span><span class="spk " style="--x:46%;--y:3%;--s:9px;--c:#FCE8D5;--d:3.1s;--w:-.8s" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12 16 13 13 16 12 24 11 16 8 13 0 12 8 11 11 8 12 0Z"/></svg></span><span class="spk dot wide" style="--x:20%;--y:30%;--s:4px;--c:#FCE8D5;--d:2.2s;--w:-.5s" aria-hidden="true"></span><span class="spk dot wide" style="--x:72%;--y:28%;--s:3px;--c:#F8D27E;--d:2.6s;--w:-1.4s" aria-hidden="true"></span><span class="spk dot " style="--x:90%;--y:70%;--s:4px;--c:#F6CBD2;--d:2.4s;--w:-2s" aria-hidden="true"></span>
+  <div class="wrap">
+    <div class="mottos" id="mottos"></div>
+    <div class="f-brand"><img src="images/logo.png" alt="Study Priorneers logo"><p class="big">Study Priorneers</p></div>
+    <div class="f-bot"><span>© 2027 Study Priorneers · Made with love for every student</span><a href="https://t.me/qxsr_07" target="_blank" rel="noopener">@qxsr_07</a><small>Disclaimer: some pictures, backgrounds and stickers on this website are from Pinterest and belong to their original creators.</small></div>
+  </div>
+  <img class="stk" src="images/stickers/cat00.png" alt="" style="top:56px;right:3%;transform:rotate(12deg)">
+  <img class="stk" src="images/stickers/cat21.png" alt="" style="top:56px;left:3%;transform:rotate(-14deg)">
+  <img class="stk hide-sm" src="images/stickers/cat16.png" alt="" style="top:44%;left:3%;transform:rotate(-8deg)">
+  <img class="stk hide-sm" src="images/stickers/cat18.png" alt="" style="bottom:14px;right:18%;transform:rotate(10deg)">
+</footer>
+
+<script>
+{
+
+  const notes=[
+    ['Batrisyia','cat12','Cikgu sabar sangat ii walaupun kadang saya ambik masa lama nak faham.'],
+    ['Eryna','cat08','Cikgu akan mengajar saya sampai saya faham sesuatu topik.'],
+    ['Erisha','cat17','Chill... Dia tak push until pikir solution sendiri.'],
+    ['Rayyan','cat14','Penerangan konsep yang jelas dan mudah difahami.'],
+    ['Dhiya','cat22','Penjelasan yang jelas.'],
+    ['Dalila','cat13','Boleh belajar secara berkumpulan atau bersama tutor mengikut kehendak dan keselesaan. Contoh yang digunakan mudah difahami.']
+  ];
+  const stage=document.getElementById('notes');
+  const hide=n=>n.slice(0,3)+'***';
+  stage.innerHTML=notes.map(([n,c,q],i)=>
+    `<article class="note pop n${i}"><img src="images/stickers/${c}.png" alt=""><div><b>${hide(n)}</b><span class="st" aria-label="5 stars">★★★★★</span><p>${q}</p></div></article>`).join('');
+
+
+  const cards=[
+    ['wink','Need a slower pace?','We go at your speed. No rushing, and every question is welcome.','calm'],
+    ['study','Better explanation','Concepts explained clearly with simple examples until you truly get it.','clear'],
+    ['read','More focus','Small groups or 1-to-1, so you get real attention every class.','focused'],
+    ['thumbs','More exercises','Plenty of practice questions to build confidence before exams.','ready']
+  ];
+  const bgs=['#FDE4E8','#FFF5D6','#E3F1EC','#E5ECF5'];
+  document.getElementById('cards').innerHTML=cards.map(([c,t,p,b],i)=>
+    `<div class="card pop" style="--r:0deg"><div class="pic" style="background:${bgs[i]}"><span class="badge">${b}</span><img src="images/cats/${c}.png" alt=""></div><h4>${t}</h4><p>${p}</p></div>`).join('');
+
+  const mottos=[['study smart and hard','#FCEFB9',-3],['we work for it, and tawakkal to Allah','#B4D7CD',2],['don’t give up! 🔥','#F6CBD2',-2],['Insyallah A+','#CDF293',3],['Try to love Maths','#F8D27E',-1]];
+  document.getElementById('mottos').innerHTML=mottos.map(([t,c,r])=>`<span class="motto pop" style="background:${c};--r:${r}deg">${t}</span>`).join('');
+
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2});
+  document.querySelectorAll('.pop').forEach((el,i)=>{el.style.transitionDelay=(i%6)*90+'ms';io.observe(el)});
+  document.querySelectorAll('.note').forEach((el,i)=>{el.style.transitionDelay=`${i*160}ms,${i*160}ms,0ms`;el.addEventListener('transitionend',()=>el.style.transitionDelay='0ms',{once:true})});
+}
+</script>
+</body>
+</html>
